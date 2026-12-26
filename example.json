@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "item": { "type": "string", "minLength": 3 },
+    "amount": { "type": "number", "minimum": 0 },
+    "tags": { "type": "array", "items": { "type": "string" }, "minItems": 2, "uniqueItems": true },
+    "status": { "type": "string", "oneOf": [{ "enum": ["ready", "pending"] }, { "enum": ["pending", "failed"] }] },
+    "note": { "type": "string" }
+  },
+  "required": ["item", "amount", "tags", "status"],
+  "additionalProperties": false
+}

@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "item": { "type": "string" },
+    "quantity": { "type": "integer" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "status": { "type": "string", "enum": ["ready", "pending", "failed"] },
+    "note": { "type": ["string", "null"] }
+  },
+  "required": ["item", "quantity", "tags", "status", "note"],
+  "additionalProperties": false
+}
